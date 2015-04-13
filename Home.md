@@ -1,0 +1,1 @@
+Hi, and welcome to my Shaped Pupil Simulation page. For my senior thesis project at Princeton University, I developed a body of MATLAB code that implements an end-to-end simulation of a shaped pupil coronagraph. 
